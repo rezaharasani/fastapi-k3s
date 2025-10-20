@@ -1,0 +1,14 @@
+replicaCount: 3
+image:
+  tag: "sha-abcdef"   # set by CI to the image SHA digest in production
+ingress:
+  enabled: true
+  host: app.prod.example.com
+autoscaling:
+  enabled: true
+  minReplicas: 3
+  maxReplicas: 10
+resources:
+  requests:
+    cpu: 250m
+    memory: 256Mi

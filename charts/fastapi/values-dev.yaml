@@ -1,0 +1,11 @@
+replicaCount: 1
+image:
+  tag: "dev-{{ .Chart.AppVersion }}" # you'll replace with CI tag substitution
+ingress:
+  enabled: false
+autoscaling:
+  enabled: false
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
